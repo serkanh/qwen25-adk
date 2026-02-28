@@ -1,0 +1,15 @@
+[project]
+name = "qwen25-adk"
+version = "0.1.0"
+description = "Google ADK agent powered by Qwen2.5 running locally on Apple Silicon via MLX"
+requires-python = ">=3.10"
+dependencies = [
+    "google-adk",
+    "litellm",
+    "httpx",
+]
+
+[project.optional-dependencies]
+mlx = [
+    "mlx-lm",
+]
